@@ -27,7 +27,7 @@ Tu solución debe pasar los siguientes casos de prueba:
 
 ## 📝 Tu Solución
 
-Deja acá el link a tu video explicando tu solución con tus palabras
+[video explicativo de la solución](https://drive.google.com/file/d/1D6d1d6J4sQ6rn-i7wchnmpTWuVHK11DA/view)
 
 
 ---
